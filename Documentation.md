@@ -1,0 +1,1 @@
+Welcome to the Project Documentation page! Here you will find my attempts in documenting code as I go, since this is the first time I have to properly document my code. Let's see how it will go
