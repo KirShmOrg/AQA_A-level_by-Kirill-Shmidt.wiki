@@ -2,6 +2,7 @@
 to the Project Documentation page! Here you will find my attempts in documenting code as I go, since this is the first time I have to properly document my code. Let's see how it will go
 
 ## provantage_ram.py
+A file which scrapes data from provantage.com database. Currently in active development
 
 ### class RAMManufacturer
 
@@ -30,5 +31,24 @@ takes human_param variable of string type and converts it into a silly code (I'l
 these are just JavaScript subroutines which were used on the website, which I converted into Python and just left them as legacy, though I might need them in the future, who knows<br>
 
 ***
+## techpowerup.py
+This script that parses CPUs and GPUs data from techpowerup.com database through requests and BeautifulSoup
 
-And that's it for now, I'll add more as I develop
+### parse_labels()
+Takes link as a string argument and returns a list of type bs4.element.Tag
+
+### get_labels_with_values()
+Takes a name of a component as a string (only “CPU” and “GPU” are accepted) and returns a dictionary of {str: list}
+
+### get_component_list()
+Takes the name of the component as a string, an optional sort_by parameter as a string, and params as a dictionary. The component name is also only “CPU” and “GPU”
+This function takes filters from the database, creates a query link from the given params dictionary, and returns a dictionary with the name of the component as a key and a list of all components that were queried as a value. This value by itself is a list of dictionaries
+
+### get_cpu_socket
+is a silly function that will be removed the class CPU very soon
+
+
+
+***
+
+And that's it for now, but I'll add more soon
