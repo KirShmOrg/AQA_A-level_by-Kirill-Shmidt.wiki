@@ -32,7 +32,7 @@ these are just JavaScript subroutines which were used on the website, which I co
 
 ***
 ## techpowerup.py
-This script that parses CPUs and GPUs data from techpowerup.com database through requests and BeautifulSoup
+This script that parses CPUs and GPUs data from techpowerup.com database through requests and BeautifulSoup. Luckily, since the website is the same for both the components, the process of fetching is the exact same and filters are the only things that change
 
 ### parse_labels()
 Takes link as a string argument and returns a list of type bs4.element.Tag
@@ -47,7 +47,8 @@ This function takes filters from the database, creates a query link from the giv
 ### get_cpu_socket
 is a silly function that will be removed the class CPU very soon
 
-
+***
+## 
 
 ***
 
