@@ -1,0 +1,1 @@
+This is a documentation page for all the classes my projects uses. I decided to split it away from Python files to introduce more clarity and clutter the other documentation page
