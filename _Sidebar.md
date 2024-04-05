@@ -8,7 +8,7 @@
 * [CPU]
 * [GPU]
 * [RAM]
-* [RAMManufacturer]
+* [RAMManufacturer](https://github.com/KirillSchmidt/AQA_A-level_by-Kirill-Shmidt/wiki/Classes-documentation#class-rammanufacturer)
 * [Motherboard]
 * [PSU]
 
