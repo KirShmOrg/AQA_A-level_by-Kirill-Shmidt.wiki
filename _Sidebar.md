@@ -3,7 +3,14 @@
 ## Python files
 * [provantage_ram.py](https://github.com/KirillSchmidt/AQA_A-level_by-Kirill-Shmidt/wiki/Documentation#provantage_rampy)
 * [techpowerup.py](https://github.com/KirillSchmidt/AQA_A-level_by-Kirill-Shmidt/wiki/Documentation#techpoweruppy)
-* [classes of hardware components]
+
+## Classes
+* [CPU]
+* [GPU]
+* [RAM]
+* [RAMManufacturer]
+* [Motherboard]
+* [PSU]
 
 ## Python tests
 * Nor documented yet
